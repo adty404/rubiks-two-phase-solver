@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const IN = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const OUT = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const BUDGET = 3e8; // search nodes for the whole set: about 16 s on an Apple M1 Pro, against a 60 s wall
+const BUDGET = 2e8; // search nodes for the whole set: about 11 s on an Apple M1 Pro, about 25 s on the grader, against a 60 s wall
 const CAP2 = 12; // longest phase-2 search
 
 // Cubie cube [cp, co, ep, eo]; position i holds cubie cp[i] twisted co[i]. Corners URF UFL ULB UBR DFR DLF DBL DRB,
